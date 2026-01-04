@@ -1,0 +1,558 @@
+CRITICAL - 2024-06-20 11:52:36 --> ErrorException: Undefined property: stdClass::$ket_masuk
+[Method: GET, Route: datapasien]
+in APPPATH\Views\datapasien.php on line 61.
+ 1 APPPATH\Views\datapasien.php(61): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$ket_masuk', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\datapasien.php', 61)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\datapasien.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('datapasien', [], true)
+ 5 APPPATH\Controllers\DataPasien.php(19): view('datapasien', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DataPasien->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DataPasien))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 11:55:15 --> ErrorException: Undefined property: stdClass::$ket_masuk
+[Method: GET, Route: datapasien]
+in APPPATH\Views\datapasien.php on line 61.
+ 1 APPPATH\Views\datapasien.php(61): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$ket_masuk', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\datapasien.php', 61)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\datapasien.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('datapasien', [], true)
+ 5 APPPATH\Controllers\DataPasien.php(19): view('datapasien', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DataPasien->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DataPasien))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 11:55:19 --> ErrorException: Undefined property: stdClass::$ket_masuk
+[Method: GET, Route: datapasien]
+in APPPATH\Views\datapasien.php on line 61.
+ 1 APPPATH\Views\datapasien.php(61): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$ket_masuk', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\datapasien.php', 61)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\datapasien.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('datapasien', [], true)
+ 5 APPPATH\Controllers\DataPasien.php(19): view('datapasien', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DataPasien->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DataPasien))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 11:55:21 --> ErrorException: Undefined property: stdClass::$ket_masuk
+[Method: GET, Route: datapasien]
+in APPPATH\Views\datapasien.php on line 61.
+ 1 APPPATH\Views\datapasien.php(61): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$ket_masuk', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\datapasien.php', 61)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\datapasien.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('datapasien', [], true)
+ 5 APPPATH\Controllers\DataPasien.php(19): view('datapasien', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DataPasien->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DataPasien))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 11:55:24 --> ErrorException: Undefined property: stdClass::$ket_masuk
+[Method: GET, Route: datapasien]
+in APPPATH\Views\datapasien.php on line 61.
+ 1 APPPATH\Views\datapasien.php(61): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$ket_masuk', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\datapasien.php', 61)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\datapasien.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('datapasien', [], true)
+ 5 APPPATH\Controllers\DataPasien.php(19): view('datapasien', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DataPasien->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DataPasien))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 11:56:46 --> ErrorException: Undefined property: stdClass::$ket_masuk
+[Method: GET, Route: datapasien]
+in APPPATH\Views\datapasien.php on line 61.
+ 1 APPPATH\Views\datapasien.php(61): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$ket_masuk', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\datapasien.php', 61)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\datapasien.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('datapasien', [], true)
+ 5 APPPATH\Controllers\DataPasien.php(19): view('datapasien', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DataPasien->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DataPasien))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 11:56:52 --> ErrorException: Undefined property: stdClass::$ket_masuk
+[Method: GET, Route: datapasien]
+in APPPATH\Views\datapasien.php on line 61.
+ 1 APPPATH\Views\datapasien.php(61): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$ket_masuk', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\datapasien.php', 61)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\datapasien.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('datapasien', [], true)
+ 5 APPPATH\Controllers\DataPasien.php(19): view('datapasien', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DataPasien->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DataPasien))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+ERROR - 2024-06-20 11:58:57 --> mysqli_sql_exception: Unknown column 'tgl_masuk' in 'field list' in C:\xampp\htdocs\manajemenigd\system\Database\MySQLi\Connection.php:308
+Stack trace:
+#0 C:\xampp\htdocs\manajemenigd\system\Database\MySQLi\Connection.php(308): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\xampp\htdocs\manajemenigd\system\Database\BaseConnection.php(722): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\manajemenigd\system\Database\BaseConnection.php(636): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\manajemenigd\app\Views\dashboard.php(6): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...')
+#4 C:\xampp\htdocs\manajemenigd\system\View\View.php(234): include('C:\\xampp\\htdocs...')
+#5 C:\xampp\htdocs\manajemenigd\system\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 C:\xampp\htdocs\manajemenigd\system\Common.php(1171): CodeIgniter\View\View->render('dashboard', Array, true)
+#7 C:\xampp\htdocs\manajemenigd\app\Controllers\AuthController.php(74): view('dashboard')
+#8 C:\xampp\htdocs\manajemenigd\system\CodeIgniter.php(933): App\Controllers\AuthController->dashboard()
+#9 C:\xampp\htdocs\manajemenigd\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#10 C:\xampp\htdocs\manajemenigd\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\manajemenigd\system\Boot.php(312): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\manajemenigd\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\manajemenigd\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\xampp\htdocs\manajemenigd\system\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs...')
+#15 {main}
+CRITICAL - 2024-06-20 11:58:57 --> Error: Call to a member function getResult() on bool
+[Method: GET, Route: dashboard]
+in APPPATH\Views\dashboard.php on line 13.
+ 1 SYSTEMPATH\View\View.php(234): include()
+ 2 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('dashboard', [], true)
+ 4 APPPATH\Controllers\AuthController.php(74): view('dashboard')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuthController->dashboard()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+ERROR - 2024-06-20 11:59:02 --> mysqli_sql_exception: Unknown column 'tgl_masuk' in 'field list' in C:\xampp\htdocs\manajemenigd\system\Database\MySQLi\Connection.php:308
+Stack trace:
+#0 C:\xampp\htdocs\manajemenigd\system\Database\MySQLi\Connection.php(308): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\xampp\htdocs\manajemenigd\system\Database\BaseConnection.php(722): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\manajemenigd\system\Database\BaseConnection.php(636): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\manajemenigd\app\Views\dashboard.php(6): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...')
+#4 C:\xampp\htdocs\manajemenigd\system\View\View.php(234): include('C:\\xampp\\htdocs...')
+#5 C:\xampp\htdocs\manajemenigd\system\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 C:\xampp\htdocs\manajemenigd\system\Common.php(1171): CodeIgniter\View\View->render('dashboard', Array, true)
+#7 C:\xampp\htdocs\manajemenigd\app\Controllers\AuthController.php(74): view('dashboard')
+#8 C:\xampp\htdocs\manajemenigd\system\CodeIgniter.php(933): App\Controllers\AuthController->dashboard()
+#9 C:\xampp\htdocs\manajemenigd\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#10 C:\xampp\htdocs\manajemenigd\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\manajemenigd\system\Boot.php(312): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\manajemenigd\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\manajemenigd\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\xampp\htdocs\manajemenigd\system\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs...')
+#15 {main}
+CRITICAL - 2024-06-20 11:59:02 --> Error: Call to a member function getResult() on bool
+[Method: GET, Route: dashboard]
+in APPPATH\Views\dashboard.php on line 13.
+ 1 SYSTEMPATH\View\View.php(234): include()
+ 2 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('dashboard', [], true)
+ 4 APPPATH\Controllers\AuthController.php(74): view('dashboard')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuthController->dashboard()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 12:24:43 --> ErrorException: Undefined variable $nurses
+[Method: GET, Route: edit_datadokter/DR01]
+in APPPATH\Views\edit_datadokter.php on line 21.
+ 1 APPPATH\Views\edit_datadokter.php(21): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $nurses', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\edit_datadokter.php', 21)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\edit_datadokter.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('edit_datadokter', [], true)
+ 5 APPPATH\Controllers\DataDokter.php(29): view('edit_datadokter', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DataDokter->edit('DR01')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DataDokter))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 12:24:48 --> ErrorException: Undefined variable $nurses
+[Method: GET, Route: edit_datadokter/DR02]
+in APPPATH\Views\edit_datadokter.php on line 21.
+ 1 APPPATH\Views\edit_datadokter.php(21): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $nurses', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\edit_datadokter.php', 21)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\edit_datadokter.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('edit_datadokter', [], true)
+ 5 APPPATH\Controllers\DataDokter.php(29): view('edit_datadokter', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DataDokter->edit('DR02')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DataDokter))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 12:25:20 --> ErrorException: Undefined variable $nurses
+[Method: GET, Route: edit_datadokter/DR01]
+in APPPATH\Views\edit_datadokter.php on line 21.
+ 1 APPPATH\Views\edit_datadokter.php(21): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $nurses', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\edit_datadokter.php', 21)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\edit_datadokter.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('edit_datadokter', [], true)
+ 5 APPPATH\Controllers\DataDokter.php(29): view('edit_datadokter', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DataDokter->edit('DR01')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DataDokter))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 12:53:49 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: about_us]
+in APPPATH\Views\about_us.php on line 19.
+ 1 APPPATH\Views\about_us.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('about_us', [], true)
+ 5 APPPATH\Controllers\AboutUsController.php(21): view('about_us', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AboutUsController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AboutUsController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 12:58:47 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: about_us]
+in APPPATH\Views\about_us.php on line 19.
+ 1 APPPATH\Views\about_us.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('about_us', [], true)
+ 5 APPPATH\Controllers\AboutUsController.php(19): view('about_us', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AboutUsController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AboutUsController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 12:58:48 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: about_us]
+in APPPATH\Views\about_us.php on line 19.
+ 1 APPPATH\Views\about_us.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('about_us', [], true)
+ 5 APPPATH\Controllers\AboutUsController.php(19): view('about_us', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AboutUsController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AboutUsController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 12:58:49 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: about_us]
+in APPPATH\Views\about_us.php on line 19.
+ 1 APPPATH\Views\about_us.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('about_us', [], true)
+ 5 APPPATH\Controllers\AboutUsController.php(19): view('about_us', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AboutUsController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AboutUsController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 12:58:52 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: about_us]
+in APPPATH\Views\about_us.php on line 19.
+ 1 APPPATH\Views\about_us.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('about_us', [], true)
+ 5 APPPATH\Controllers\AboutUsController.php(19): view('about_us', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AboutUsController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AboutUsController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 13:00:03 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: about_us]
+in APPPATH\Views\about_us.php on line 19.
+ 1 APPPATH\Views\about_us.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('about_us', [], true)
+ 5 APPPATH\Controllers\AboutUsController.php(19): view('about_us', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AboutUsController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AboutUsController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 13:00:04 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: about_us]
+in APPPATH\Views\about_us.php on line 19.
+ 1 APPPATH\Views\about_us.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('about_us', [], true)
+ 5 APPPATH\Controllers\AboutUsController.php(19): view('about_us', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AboutUsController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AboutUsController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 13:00:14 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: about_us]
+in APPPATH\Views\about_us.php on line 19.
+ 1 APPPATH\Views\about_us.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('about_us', [], true)
+ 5 APPPATH\Controllers\AboutUsController.php(19): view('about_us', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AboutUsController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AboutUsController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 13:00:15 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: about_us]
+in APPPATH\Views\about_us.php on line 19.
+ 1 APPPATH\Views\about_us.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('about_us', [], true)
+ 5 APPPATH\Controllers\AboutUsController.php(19): view('about_us', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AboutUsController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AboutUsController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 13:00:15 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: about_us]
+in APPPATH\Views\about_us.php on line 19.
+ 1 APPPATH\Views\about_us.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('about_us', [], true)
+ 5 APPPATH\Controllers\AboutUsController.php(19): view('about_us', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AboutUsController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AboutUsController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 13:00:19 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: about_us]
+in APPPATH\Views\about_us.php on line 19.
+ 1 APPPATH\Views\about_us.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('about_us', [], true)
+ 5 APPPATH\Controllers\AboutUsController.php(19): view('about_us', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AboutUsController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AboutUsController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 13:38:49 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "C:\xampp\htdocs\manajemenigd\public\image\giyan.jpg"
+[Method: GET, Route: images/C:%5Cxampp%5Chtdocs%5Cmanajemenigd%5Cpublic%5Cimage%5Cgiyan.jpg]
+in SYSTEMPATH\Router\Router.php on line 736.
+ 1 SYSTEMPATH\Router\Router.php(203): CodeIgniter\Router\Router->checkDisallowedChars('images/C:\\xampp\\htdocs\\manajemenigd\\public\\image\\giyan.jpg')
+ 2 SYSTEMPATH\CodeIgniter.php(834): CodeIgniter\Router\Router->handle('images/C:\\xampp\\htdocs\\manajemenigd\\public\\image\\giyan.jpg')
+ 3 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 13:38:50 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "C:\xampp\htdocs\manajemenigd\public\image\giyan.jpg"
+[Method: GET, Route: images/C:%5Cxampp%5Chtdocs%5Cmanajemenigd%5Cpublic%5Cimage%5Cgiyan.jpg]
+in SYSTEMPATH\Router\Router.php on line 736.
+ 1 SYSTEMPATH\Router\Router.php(203): CodeIgniter\Router\Router->checkDisallowedChars('images/C:\\xampp\\htdocs\\manajemenigd\\public\\image\\giyan.jpg')
+ 2 SYSTEMPATH\CodeIgniter.php(834): CodeIgniter\Router\Router->handle('images/C:\\xampp\\htdocs\\manajemenigd\\public\\image\\giyan.jpg')
+ 3 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 13:38:53 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "C:\xampp\htdocs\manajemenigd\public\image\giyan.jpg"
+[Method: GET, Route: images/C:%5Cxampp%5Chtdocs%5Cmanajemenigd%5Cpublic%5Cimage%5Cgiyan.jpg]
+in SYSTEMPATH\Router\Router.php on line 736.
+ 1 SYSTEMPATH\Router\Router.php(203): CodeIgniter\Router\Router->checkDisallowedChars('images/C:\\xampp\\htdocs\\manajemenigd\\public\\image\\giyan.jpg')
+ 2 SYSTEMPATH\CodeIgniter.php(834): CodeIgniter\Router\Router->handle('images/C:\\xampp\\htdocs\\manajemenigd\\public\\image\\giyan.jpg')
+ 3 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 13:38:55 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "C:\xampp\htdocs\manajemenigd\public\image\giyan.jpg"
+[Method: GET, Route: images/C:%5Cxampp%5Chtdocs%5Cmanajemenigd%5Cpublic%5Cimage%5Cgiyan.jpg]
+in SYSTEMPATH\Router\Router.php on line 736.
+ 1 SYSTEMPATH\Router\Router.php(203): CodeIgniter\Router\Router->checkDisallowedChars('images/C:\\xampp\\htdocs\\manajemenigd\\public\\image\\giyan.jpg')
+ 2 SYSTEMPATH\CodeIgniter.php(834): CodeIgniter\Router\Router->handle('images/C:\\xampp\\htdocs\\manajemenigd\\public\\image\\giyan.jpg')
+ 3 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 14:00:22 --> ErrorException: Undefined variable $developer
+[Method: GET, Route: about_us]
+in APPPATH\Views\about_us.php on line 19.
+ 1 APPPATH\Views\about_us.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $developer', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('about_us', [], true)
+ 5 APPPATH\Controllers\AboutUsController.php(30): view('about_us', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AboutUsController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AboutUsController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 14:00:23 --> ErrorException: Undefined variable $developer
+[Method: GET, Route: about_us]
+in APPPATH\Views\about_us.php on line 19.
+ 1 APPPATH\Views\about_us.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $developer', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('about_us', [], true)
+ 5 APPPATH\Controllers\AboutUsController.php(30): view('about_us', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AboutUsController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AboutUsController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 14:00:23 --> ErrorException: Undefined variable $developer
+[Method: GET, Route: about_us]
+in APPPATH\Views\about_us.php on line 19.
+ 1 APPPATH\Views\about_us.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $developer', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('about_us', [], true)
+ 5 APPPATH\Controllers\AboutUsController.php(30): view('about_us', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AboutUsController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AboutUsController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 14:00:23 --> ErrorException: Undefined variable $developer
+[Method: GET, Route: about_us]
+in APPPATH\Views\about_us.php on line 19.
+ 1 APPPATH\Views\about_us.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $developer', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('about_us', [], true)
+ 5 APPPATH\Controllers\AboutUsController.php(30): view('about_us', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AboutUsController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AboutUsController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 14:00:23 --> ErrorException: Undefined variable $developer
+[Method: GET, Route: about_us]
+in APPPATH\Views\about_us.php on line 19.
+ 1 APPPATH\Views\about_us.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $developer', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('about_us', [], true)
+ 5 APPPATH\Controllers\AboutUsController.php(30): view('about_us', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AboutUsController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AboutUsController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 14:01:12 --> ErrorException: Undefined variable $developer
+[Method: GET, Route: about_us]
+in APPPATH\Views\about_us.php on line 19.
+ 1 APPPATH\Views\about_us.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $developer', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('about_us', [], true)
+ 5 APPPATH\Controllers\AboutUsController.php(30): view('about_us', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AboutUsController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AboutUsController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 14:01:13 --> ErrorException: Undefined variable $developer
+[Method: GET, Route: about_us]
+in APPPATH\Views\about_us.php on line 19.
+ 1 APPPATH\Views\about_us.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $developer', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('about_us', [], true)
+ 5 APPPATH\Controllers\AboutUsController.php(30): view('about_us', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AboutUsController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AboutUsController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 14:01:28 --> ErrorException: Undefined variable $developer
+[Method: GET, Route: about_us]
+in APPPATH\Views\about_us.php on line 19.
+ 1 APPPATH\Views\about_us.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $developer', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('about_us', [], true)
+ 5 APPPATH\Controllers\AboutUsController.php(30): view('about_us', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AboutUsController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AboutUsController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
+CRITICAL - 2024-06-20 14:01:28 --> ErrorException: Undefined variable $developer
+[Method: GET, Route: about_us]
+in APPPATH\Views\about_us.php on line 19.
+ 1 APPPATH\Views\about_us.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $developer', 'C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\manajemenigd\\app\\Views\\about_us.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('about_us', [], true)
+ 5 APPPATH\Controllers\AboutUsController.php(30): view('about_us', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AboutUsController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AboutUsController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(312): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\Commands\Server\rewrite.php(49): require_once('C:\\xampp\\htdocs\\manajemenigd\\public\\index.php')
